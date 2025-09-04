@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Empowerment Technology Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff); /* light gradient blue */
+      color: #333;
+      min-height: 100vh;
+      transition: background 0.5s ease, color 0.5s ease;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: rgba(0,0,0,0.6);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.7);
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #004080;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255,255,255,0.9);
+      border-radius: 10px;
+      margin-top: 20px;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: rgba(0,0,0,0.7);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    button {
+      background: #0056b3;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-top: 15px;
+    }
+    button:hover {
+      background: #003d80;
+    }
+    .dark-mode {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #f0f0f0;
+    }
+    .dark-mode section {
+      background: rgba(20,20,20,0.9);
+    }
+    .dark-mode .card {
+      background: #2c3e50;
+      color: white;
+    }
+    .dark-mode nav {
+      background: rgba(20,20,20,0.9);
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Empowerment Technology</h1>
+    <button onclick="toggleMode()">Toggle Dark/Light Mode</button>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#importance">Importance</a>
+    <a href="#media">Media</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to Empowerment Technology</h2>
+    <p>Empowerment Technology (E-Tech) helps students use digital tools effectively. This project shows the role of ICT in communication, multimedia, and collaboration.</p>
+  </section>
+
+  <!-- Importance Section -->
+  <section id="importance">
+    <h2>Why Empowerment Technology Matters</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Collaboration</h3>
+        <p>Students can work together online using modern tools.</p>
+      </div>
+      <div class="card">
+        <h3>Creativity</h3>
+        <p>We can express ideas through multimedia like images, videos, and audio.</p>
+      </div>
+      <div class="card">
+        <h3>Accessibility</h3>
+        <p>Information is easier to access anytime and anywhere.</p>
+      </div>
+    </div>
+    <button onclick="window.location.href='#home'">⬅ Back to Home</button>
+  </section>
+
+  <!-- Multimedia Section -->
+  <section id="media">
+    <h2>Example of Multimedia in E-Tech</h2>
+    <p>Here’s an ICT-related GIF image that show how technology can be used us call and such.</p>
+    <div style="text-align:center;">
+      <!-- Local Image -->
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm01MnR4bzFrdDlxbml4ZmZzZG41c2F5NnY1a2Z1bjl5bm4zbXB2ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RD2n7uh3PjGg/giphy.gif" 
+     alt="Multimedia Elements GIF" width="500" 
+     style="border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      <br><br>
+      <br><br>
+      <!-- GIF Image -->
+      <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" 
+           alt="Animated technology GIF" width="400" 
+           style="border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+      <p><em>This GIF shows technology in action — a key part of Empowerment Technology.</em></p>
+    </div>
+    <button onclick="window.location.href='#home'">⬅ Back to Home</button>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return sendMessage()">
+      <label for="name">Name:</label><br>
+      <input id="name" type="text" required><br><br>
+      <label for="email">Email:</label><br>
+      <input id="email" type="email" required><br><br>
+      <label for="message">Message:</label><br>
+      <textarea id="message" rows="4" required></textarea><br><br>
+      <button type="submit">Send</button>
+    </form>
+    <button onclick="window.location.href='#home'">⬅ Back to Home</button>
+  </section>
+
+  <footer>
+    <p>WEBSITE LAYOUT</p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+    function sendMessage() {
+      alert("Message Sent!");
+      return false;
+    }
+  </script>
+</body>
+</html>
